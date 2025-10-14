@@ -2,3 +2,15 @@ Jordan:
 1. Set up kanban board for the backlog and started making the CRC cards
 2. Finish the CRC cards and backlog if not done
 3.deciding in more detail how the app is going to work and what features to include
+
+Abubakar:
+1. Set up figma and made a temporary mock UI diagram for the app
+2. Finish UI mockup with teamates add comments and storyboard sequences
+3. Implement better scanner functionality, decide with the whole groupon what the project will look like
+
+Lijo:
+1. Set up figma and made a temporary mock UI diagram for the app
+2. Finish UI mockup with teamates add comments and storyboard sequences
+3. Implement better scanner functionality, decide with the whole group on what the project will look like
+
+
