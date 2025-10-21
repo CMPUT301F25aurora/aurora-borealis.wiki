@@ -1,4 +1,4 @@
-Welcome to the aurora-borealis wiki!
+Welcome to the Fair-Chance Lottery app wiki!
 
 
 ## # **User Interface Mock-up Sequence**
