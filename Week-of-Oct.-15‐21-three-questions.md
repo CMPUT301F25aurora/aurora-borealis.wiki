@@ -21,7 +21,6 @@ Rayhan:
 3. make the UI look more pleasing by adding more colours and better design.
 
 Ujjawal:
-
-1. Set up the Kanban board for the backlog with Jordan.
-2. Helped organize and refine backlog items.
-3. Contributed to planning how the app will function and what features to include.
+1. Finalized the Kanban board for the backlog.
+2. Discussed and set task priorities with the team.
+3. Ensured progress on the backlog was halfway complete before moving to the next stage.
