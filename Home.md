@@ -15,3 +15,9 @@ Welcome to the Fair-Chance Lottery app wiki!
 
 <img width="471" height="434" alt="UI mockup with comments" src="https://github.com/user-attachments/assets/b53ac066-f13b-451e-9d49-a8dfc03807a4" />
 
+
+## **CRC Cards**
+
+
+<img width="1131" height="811" alt="CRC drawio" src="https://github.com/user-attachments/assets/38b9eb03-f19b-44aa-9b03-92a2801a78d3" />
+
