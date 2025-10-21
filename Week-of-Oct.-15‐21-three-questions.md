@@ -14,3 +14,8 @@ Jordan:
 2. Review parts of part 2 and get started on next part if all done 
 3. will think more about how app is going to run and add more classes to CRC
    cards if needed.
+
+Rayhan:
+1. Set up the kanban board along with their priorities
+2. help set up backend for project part 2
+3. make the UI look more pleasing by adding more colours and better design.
