@@ -21,3 +21,4 @@ Welcome to the Fair-Chance Lottery app wiki!
 
 [CRCpdf.drawio.pdf](https://github.com/user-attachments/files/23032046/CRCpdf.drawio.pdf)
 
+<img width="1131" height="811" alt="CRC drawio" src="https://github.com/user-attachments/assets/336ccd91-6f04-4372-976b-a1dbb9ced4e1" />
