@@ -21,7 +21,6 @@ Omar:
 Ujjawal:
 1. Set up the Kanban board for the backlog with Jordan.
 2. Helped organize and refine backlog items.
-
 3. Contributed to planning how the app will function and what features to include.
 
 
