@@ -3,6 +3,8 @@ Welcome to the Fair-Chance Lottery app wiki!
 
 ## **User Interface Mock-up Sequence**
 [UI_Mockup_Sequence.pdf](https://github.com/user-attachments/files/23015810/UI_Mockup_Sequence.pdf)
+
+
 <img width="1183" height="799" alt="image" src="https://github.com/user-attachments/assets/9b972e03-8ec4-424d-8606-b8d430c36f6e" />
 
 
