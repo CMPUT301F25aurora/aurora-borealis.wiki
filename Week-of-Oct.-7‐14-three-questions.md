@@ -18,5 +18,10 @@ Omar:
 2. Finish UI mockup with teamates add comments and storyboard sequences
 3. Implement better scanner functionality, decide with the whole group on what the project will look like
 
+Ujjawal:
+1. Set up the Kanban board for the backlog with Jordan.
+2. Helped organize and refine backlog items.
+
+3. Contributed to planning how the app will function and what features to include.
 
 
