@@ -19,3 +19,9 @@ Rayhan:
 1. Set up the kanban board along with their priorities
 2. help set up backend for project part 2
 3. make the UI look more pleasing by adding more colours and better design.
+
+Ujjawal:
+
+1. Set up the Kanban board for the backlog with Jordan.
+2. Helped organize and refine backlog items.
+3. Contributed to planning how the app will function and what features to include.
