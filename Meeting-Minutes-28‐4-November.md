@@ -12,3 +12,8 @@ Omar:
 1. worked on organizer-side features for part 3
 2. fixed and improved the design of the welcome page for better user experience
 3. assisted with testing and verifying functionality across multiple app pages
+
+Jordan: 
+1. Set up initial Firebase and first version basic logins, (Nov4-7: UML diagram)
+2. keep working on Part 3 deliverables, make sure User stories for P3 are labeled in backlog
+3. try to look for errors/missing parts of deliverables and add them
