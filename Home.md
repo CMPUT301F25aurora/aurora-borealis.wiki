@@ -1,4 +1,4 @@
-Welcome to the Fair-Chance Lottery app wiki!
+Welcome to the Aurora-Chance Lottery app wiki!
 
 
 ## **User Interface Mock-up Sequence**
