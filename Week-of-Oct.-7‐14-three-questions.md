@@ -24,7 +24,6 @@ Ujjawal:
 3. Contributed to planning how the app will function and what features to include.
 
 Rayhan:
-
-1. Helped refine the Figma mock UI and added layout adjustments based on team feedback.
-2. Worked with teammates to connect design ideas to app functionality and planned the user navigation flow.
-3. Contributed to discussions on improving the QR scanner feature and organizing project structure for implementation.
+1. Set up the kanban board along with their priorities
+2. help set up backend for project part 2
+3. make the UI look more pleasing by adding more colours and better design.
