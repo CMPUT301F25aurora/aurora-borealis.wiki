@@ -1,0 +1,1 @@
+Welcome to the Aurora-chance Lottery app wiki!
