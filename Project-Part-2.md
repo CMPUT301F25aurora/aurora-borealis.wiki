@@ -1,5 +1,3 @@
-Welcome to the Aurora-Chance Lottery app wiki!
-
 
 ## **User Interface Mock-up Sequence**
 [UI_Mockup_Sequence.pdf](https://github.com/user-attachments/files/23015810/UI_Mockup_Sequence.pdf)
