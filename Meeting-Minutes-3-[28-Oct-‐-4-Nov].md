@@ -22,3 +22,11 @@ Jordan:
 1. Set up initial Firebase and first version basic logins, (Nov4-7: UML diagram)
 2. keep working on Part 3 deliverables, make sure User stories for P3 are labeled in backlog
 3. try to look for errors/missing parts of deliverables and add them
+
+
+Ujjawal:
+1. Built and fixed main app features for organizer and entrant sides with Firebase integration.
+2. Improved UI layouts and linked screens properly for smooth navigation.
+3. Managed Git merges, fixed conflicts, and helped finalize the app for submission.
+
+
