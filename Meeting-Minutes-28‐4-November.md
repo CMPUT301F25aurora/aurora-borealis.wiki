@@ -1,3 +1,8 @@
+Abubakar:
+1. Implemented user stories for Organizer and Entrant, made UI-mockups for the app.
+2. Make sure Java-docs, and test cases have been implemented appropriately
+3. Figure out database crossover between entrant and organizer. 
+
 Lijo:
 1. finished implementing user stories for entrant page for part 3
 2. make sure we have all deliverables for project part 3 submission
