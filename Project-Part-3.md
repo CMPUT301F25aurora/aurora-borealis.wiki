@@ -1,0 +1,9 @@
+## **User Interface Mock-up Sequence**
+
+<img width="979" height="861" alt="image" src="https://github.com/user-attachments/assets/a18b0f76-6ac8-4eae-a5d1-8c0295597357" />
+
+
+
+## **UI Mock-up Description**
+
+<img width="788" height="844" alt="image" src="https://github.com/user-attachments/assets/2b732499-c8a4-45e1-9ef9-8998e6eca4ab" />
