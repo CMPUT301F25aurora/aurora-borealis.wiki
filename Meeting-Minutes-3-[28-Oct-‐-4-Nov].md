@@ -25,7 +25,7 @@ Jordan:
 
 
 Ujjawal:
-1. Built and fixed main app features for organizer and entrant sides with Firebase integration.
+1. Built and fixed main app features for admin and entrant sides with Firebase integration.
 2. Improved UI layouts and linked screens properly for smooth navigation.
 3. Managed Git merges, fixed conflicts, and helped finalize the app for submission.
 
