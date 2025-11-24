@@ -1,5 +1,6 @@
 Rayhan:
-
 1.implemented and tested user stories for organizer-side features for part 3 
+
 2.fixed several bugs across event creation, profile, and navigation activities 
+
 3.helped polish UI consistency and ensured app stability for the final submission
