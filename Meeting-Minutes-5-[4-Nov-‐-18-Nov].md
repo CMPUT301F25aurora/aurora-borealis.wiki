@@ -12,3 +12,8 @@ Ujjawal:
 1. Worked on the overall aesthethic of the app
 2. Improve Logs in firebase
 3. Implemented new UI changes
+
+Lijo:
+1. worked on implementing use stories for entrant 
+2. improve the firebase database
+3. implement rest of the user stories
