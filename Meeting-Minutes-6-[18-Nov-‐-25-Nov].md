@@ -13,3 +13,8 @@ Ujjawal
 2. Finished overall app performance and cleaner backgrounds
 3. Improved app performance by removing unwanted methods
 
+Abubakar
+1. Finished map implementation
+2. do Javadocs and Restrict API key
+3. Clean the src and remove unwanted junk
+
