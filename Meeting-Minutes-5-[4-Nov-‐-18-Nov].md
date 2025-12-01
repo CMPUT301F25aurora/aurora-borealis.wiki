@@ -14,6 +14,11 @@ Ujjawal:
 3. Implemented new UI changes
 
 Lijo:
-1. worked on implementing use stories for entrant 
+1. worked on implementing user stories for entrant 
 2. improve the firebase database
 3. implement rest of the user stories
+
+Omar:
+1. Implemented user stories for organizer features
+2. Contributed UI updates to improve consistency and usability
+3. Started working on the lottery functionality
