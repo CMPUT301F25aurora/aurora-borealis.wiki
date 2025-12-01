@@ -17,6 +17,8 @@
 ## UML
 <img width="3922" height="4274" alt="UML2 drawio" src="https://github.com/user-attachments/assets/c7880bbc-e61c-4075-910c-15b009d4f9e9" />
 
+<img width="2746" height="2992" alt="UML3 drawio" src="https://github.com/user-attachments/assets/8a9a4659-a720-43a3-ab28-9aa1662f4927" />
+
 [UML2.drawio.pdf](https://github.com/user-attachments/files/23867340/UML2.drawio.pdf)
 
 
