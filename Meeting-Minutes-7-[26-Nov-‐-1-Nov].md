@@ -1,2 +1,3 @@
 Lijo:
-1. 
+1. finish the project
+2. 
