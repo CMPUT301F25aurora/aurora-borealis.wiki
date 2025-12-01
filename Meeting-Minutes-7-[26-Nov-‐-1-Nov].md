@@ -4,6 +4,7 @@ Lijo:
 3. no issues
 
 Rayhan
+
 1.fixed multiple miscellaneous bugs across the app
 
 2.added custom fonts to improve UI aesthetics and consistency
