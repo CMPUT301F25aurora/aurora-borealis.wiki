@@ -1,3 +1,3 @@
 ## User Interface Mockup  
 
-<img width="800" height="3613" alt="Group 2" src="https://github.com/user-attachments/assets/0f216875-db5e-40cd-8891-74f9179f2514" />
+<img width="200" height="3613" alt="Group 2" src="https://github.com/user-attachments/assets/0f216875-db5e-40cd-8891-74f9179f2514" />
