@@ -18,3 +18,8 @@ Omar:
 2. Implemented the reroll functionality and ensured it worked smoothly with existing features
 3. Fixed remaining UI bugs to improve overall usability and visual consistency
 
+Ujjawa:
+1. Fixed major bugs and formatting in the app
+2. Improved app performance and compile time removing unwanted methods
+3. Helped with UI bugs and code format
+
