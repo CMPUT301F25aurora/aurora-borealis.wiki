@@ -1,7 +1,8 @@
 ## User Interface Mockup Sequence
 
-<img src="https://github.com/user-attachments/assets/b38bd795-dc98-4d8b-8107-65900b6169f0" width="900">   
-[UI Mockup Sequence PDF](https://github.com/user-attachments/files/23864504/UI_Mockup_Sequence.pdf)  
+<img src="https://github.com/user-attachments/assets/b38bd795-dc98-4d8b-8107-65900b6169f0" width="900"> 
+  
+[UI_Mockup_Sequence.pdf](https://github.com/user-attachments/files/23864520/UI_Mockup_Sequence.pdf)  
 
 
 ##User Interface Mockup Description  
