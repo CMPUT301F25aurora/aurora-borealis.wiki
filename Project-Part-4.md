@@ -10,3 +10,5 @@
 <img src="https://github.com/user-attachments/assets/a16bc849-d60c-4130-a771-67371094c014" width="900">  
 
 [UI_Mockup_Description.pdf](https://github.com/user-attachments/files/23864580/UI_Mockup_Description.pdf)
+
+## UML
