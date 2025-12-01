@@ -18,3 +18,8 @@ Abubakar
 2. do Javadocs and Restrict API key
 3. Clean the src and remove unwanted junk
 
+Omar
+1. Finished implementing the lottery functionality
+2. Started working on organizer event features
+3. Contributed UI and logic improvements to ensure smooth integration of new features
+
