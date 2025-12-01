@@ -20,3 +20,9 @@ Abubakar:
 1. Implemented User Stories
 2. Revamped the UI a more user-friendly experience.
 3. Fix bugs
+
+Omar:
+
+1. Implemented and tested user stories for organizer side features
+2. Contributed UI improvements to enhance usability and visual consistency
+3. Assisted in fixing bugs and ensuring overall app stability
