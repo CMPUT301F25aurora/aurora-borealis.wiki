@@ -23,3 +23,9 @@ Omar
 2. Started working on organizer event features
 3. Contributed UI and logic improvements to ensure smooth integration of new features
 
+Jordan
+
+1. started working on some tests
+2. try to finish up tests and UML
+3. make sure  comments present for every test
+
