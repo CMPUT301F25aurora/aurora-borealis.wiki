@@ -23,3 +23,7 @@ Ujjawa:
 2. Improved app performance and compile time removing unwanted methods
 3. Helped with UI bugs and code format
 
+Jordan:
+1. Updated UML classes and added new ones
+2. double check everything is there
+3. project done
