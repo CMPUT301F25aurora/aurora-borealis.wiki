@@ -13,3 +13,8 @@ Abubakar:
 2. fix some final bugs
 3. clean up code and test-cases and finish for submission.
 
+Omar:
+1. Generated comprehensive Javadocs across major classes for final documentation
+2. Implemented the reroll functionality and ensured it worked smoothly with existing features
+3. Fixed remaining UI bugs to improve overall usability and visual consistency
+
