@@ -5,6 +5,8 @@ Lijo:
 
 Rayhan
 1.fixed multiple miscellaneous bugs across the app
+
 2.added custom fonts to improve UI aesthetics and consistency
+
 3.helped clean up layout issues and minor UI glitches
 
